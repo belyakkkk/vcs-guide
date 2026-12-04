@@ -10,107 +10,117 @@
 <body>
 
   <header>
-    <h1>VCS Guide</h1>
+    <h1><img class="site-logo" src="images/logo-32.webp"
+      srcset="images/logo-32.webp 32w, images/logo-64.webp 64w" sizes="32px"
+      width="32" height="32" alt="" title="Логотип VCS Guide"> VCS Guide</h1>
     <nav>
       <button class="burger" aria-label="Меню">☰</button>
       <ul class="nav-list">
-  <li><a href="index.html">Главная</a></li>
-  <li><a href="history.html">История</a></li>
-  <li><a href="git.html">Git</a></li>
-  <li><a href="svn.html">SVN</a></li>
-  <li><a href="comparison.html">Сравнение</a></li>
-  <li><a href="commands.html">Команды</a></li>
-  <li><a href="workflow.html">Процесс</a></li>
-  <li><a href="video.html">Видео</a></li>
-  <li><a href="contact.html">Контакты</a></li>
-</ul>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="history.html">История</a></li>
+        <li><a href="git.html">Git</a></li>
+        <li><a href="svn.html">SVN</a></li>
+        <li><a href="comparison.html">Сравнение</a></li>
+        <li><a href="commands.html">Команды</a></li>
+        <li><a href="workflow.html">Процесс</a></li>
+        <li><a href="video.html">Видео</a></li>
+        <li><a href="contact.html">Контакты</a></li>
+      </ul>
     </nav>
   </header>
 
   <div class="layout">
     <main>
-  <h2>Сравнение Git и SVN</h2>
-  
-  <p>Git и SVN — две принципиально разные системы контроля версий. Ниже приведено их подробное сравнение по ключевым критериям.</p>
+      <h2>Сравнение Git и SVN</h2>
 
-  <table>
-    <caption>Сравнительная таблица Git и SVN</caption>
-    <thead>
-      <tr>
-        <th scope="col">Критерий</th>
-        <th scope="col">Git</th>
-        <th scope="col">SVN</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <th scope="row">Модель</th>
-        <td>Распределённая</td>
-        <td>Централизованная</td>
-      </tr>
-      <tr>
-        <th scope="row">Скорость</th>
-        <td>Высокая (локальные операции)</td>
-        <td>Зависит от сети</td>
-      </tr>
-      <tr>
-        <th scope="row">Ветвление</th>
-        <td>Дёшево и быстро</td>
-        <td>Дорого (копирование каталогов)</td>
-      </tr>
-      <tr>
-        <th scope="row">Офлайн-работа</th>
-        <td>Полностью возможна</td>
-        <td>Ограничена</td>
-      </tr>
-      <tr>
-        <th scope="row">Хранение истории</th>
-        <td>Полная копия у каждого</td>
-        <td>Только на сервере</td>
-      </tr>
-      <tr>
-        <th scope="row">Сложность освоения</th>
-        <td>Средняя</td>
-        <td>Низкая</td>
-      </tr>
-      <tr>
-        <th scope="row">Популярность в 2026</th>
-        <td>Доминирует</td>
-        <td>Устаревает</td>
-      </tr>
-    </tbody>
-  </table>
+      <p>Git и SVN — две принципиально разные системы контроля версий. Ниже приведено их подробное сравнение по ключевым критериям.</p>
 
-  <h3>Когда что выбрать?</h3>
-  
-  <h4>Git подойдёт, если:</h4>
-  <ul>
-    <li>Команда распределённая, работает из разных мест</li>
-    <li>Нужно активное ветвление и эксперименты</li>
-    <li>Важна скорость работы</li>
-    <li>Проект — open source или стартап</li>
-  </ul>
+      <div class="table-scroll" tabindex="0" role="region" aria-label="Сравнительная таблица Git и SVN">
+        <table id="comparison-table">
+          <caption>Сравнительная таблица Git и SVN</caption>
+          <thead>
+            <tr>
+              <th scope="col">Критерий</th>
+              <th scope="col">Git</th>
+              <th scope="col">SVN</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Модель</th>
+              <td>Распределённая</td>
+              <td>Централизованная</td>
+            </tr>
+            <tr>
+              <th scope="row">Скорость</th>
+              <td>Высокая (локальные операции)</td>
+              <td>Зависит от сети</td>
+            </tr>
+            <tr>
+              <th scope="row">Ветвление</th>
+              <td>Дёшево и быстро</td>
+              <td>Дорого (копирование каталогов)</td>
+            </tr>
+            <tr>
+              <th scope="row">Офлайн-работа</th>
+              <td>Полностью возможна</td>
+              <td>Ограничена</td>
+            </tr>
+            <tr>
+              <th scope="row">Хранение истории</th>
+              <td>Полная копия у каждого</td>
+              <td>Только на сервере</td>
+            </tr>
+            <tr>
+              <th scope="row">Сложность освоения</th>
+              <td>Средняя</td>
+              <td>Низкая</td>
+            </tr>
+            <tr>
+              <th scope="row">Популярность в 2026</th>
+              <td>Доминирует</td>
+              <td>Устаревает</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
 
-  <h4>SVN подойдёт, если:</h4>
-  <ul>
-    <li>Нужна жёсткая централизация</li>
-    <li>Команда небольшая и работает в одном офисе</li>
-    <li>Проект унаследованный, миграция нецелесообразна</li>
-    <li>Требуется простая линейная история</li>
-  </ul>
-</main>
+      <h3 id="decision">Когда что выбрать?</h3>
+
+      <p>Например, если вы работаете в дороге без интернета, в Git можно сделать локальный коммит и отправить его позже. В SVN вы можете редактировать рабочую копию без сети, но для записи коммита нужен доступ к центральному репозиторию.</p>
+
+      <h4>Git подойдёт, если:</h4>
+      <ul>
+        <li>Команда распределённая, работает из разных мест</li>
+        <li>Нужно активное ветвление и эксперименты</li>
+        <li>Важна скорость работы</li>
+        <li>Проект — open source или стартап</li>
+      </ul>
+
+      <h4>SVN подойдёт, если:</h4>
+      <ul>
+        <li>Нужна жёсткая централизация</li>
+        <li>Команда небольшая и работает в одном офисе</li>
+        <li>Проект унаследованный, миграция нецелесообразна</li>
+        <li>Требуется простая линейная история</li>
+      </ul>
+    </main>
 
     <aside>
-      <h3>Быстрые ссылки</h3>
-      <ul>
-        <li><a href="comparison.html">Git vs SVN</a></li>
-        <li><a href="commands.html">Шпаргалка команд</a></li>
-      </ul>
+      <nav aria-labelledby="page-nav">
+        <h3 id="page-nav">На этой странице</h3>
+        <ul>
+          <li><a href="#comparison-table">Таблица сравнения</a></li>
+          <li><a href="#decision">Когда что выбрать?</a></li>
+          <li><a href="workflow.html">Рабочие процессы Git и SVN</a></li>
+        </ul>
+      </nav>
     </aside>
   </div>
 
   <footer>
-    <p>© 2026, VCS Guide</p>
+    <p>© 2026, VCS Guide · <a href="contact.html">Контакты</a> ·
+      <a href="https://github.com/belyakkkk/vcs-guide">Репозиторий проекта</a></p>
   </footer>
 
   <script src="js/menu.js"></script>

@@ -10,20 +10,22 @@
 <body>
 
   <header>
-    <h1>VCS Guide</h1>
+    <h1><img class="site-logo" src="images/logo-32.webp"
+      srcset="images/logo-32.webp 32w, images/logo-64.webp 64w" sizes="32px"
+      width="32" height="32" alt="" title="Логотип VCS Guide"> VCS Guide</h1>
     <nav>
       <button class="burger" aria-label="Меню">☰</button>
       <ul class="nav-list">
-  <li><a href="index.html">Главная</a></li>
-  <li><a href="history.html">История</a></li>
-  <li><a href="git.html">Git</a></li>
-  <li><a href="svn.html">SVN</a></li>
-  <li><a href="comparison.html">Сравнение</a></li>
-  <li><a href="commands.html">Команды</a></li>
-  <li><a href="workflow.html">Процесс</a></li>
-  <li><a href="video.html">Видео</a></li>
-  <li><a href="contact.html">Контакты</a></li>
-</ul>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="history.html">История</a></li>
+        <li><a href="git.html">Git</a></li>
+        <li><a href="svn.html">SVN</a></li>
+        <li><a href="comparison.html">Сравнение</a></li>
+        <li><a href="commands.html">Команды</a></li>
+        <li><a href="workflow.html">Процесс</a></li>
+        <li><a href="video.html">Видео</a></li>
+        <li><a href="contact.html">Контакты</a></li>
+      </ul>
     </nav>
   </header>
 
@@ -31,19 +33,27 @@
     <main>
       <h2>Что такое система контроля версий?</h2>
       <p>Система контроля версий (VCS) — это инструмент, который записывает изменения в файлы с течением времени. Это позволяет вернуться к любой предыдущей версии проекта.</p>
+      <h3>Зачем хранить историю</h3>
+      <p>Представьте, что после изменения меню перестала открываться страница. В системе контроля версий можно посмотреть, какие строки поменялись, и найти изменение, после которого возникла проблема. Когда над проектом работают несколько человек, история показывает, кто внёс правку и с какой задачей она связана.</p>
+      <h3>С чего начать изучение</h3>
+      <p>Сначала сравните, где Git и SVN хранят историю. Затем откройте шпаргалку и сопоставьте команды проверки состояния, просмотра изменений и записи новой версии.</p>
     </main>
 
     <aside>
-      <h3>Быстрые ссылки</h3>
-      <ul>
-        <li><a href="comparison.html">Git vs SVN</a></li>
-        <li><a href="commands.html">Шпаргалка команд</a></li>
-      </ul>
+      <nav aria-labelledby="page-nav">
+        <h3 id="page-nav">С чего начать</h3>
+        <ul>
+          <li><a href="history.html">История VCS</a></li>
+          <li><a href="comparison.html">Сравнить Git и SVN</a></li>
+          <li><a href="commands.html">Шпаргалка команд</a></li>
+        </ul>
+      </nav>
     </aside>
   </div>
 
   <footer>
-    <p>© 2026, VCS Guide</p>
+    <p>© 2026, VCS Guide · <a href="contact.html">Контакты</a> ·
+      <a href="https://github.com/belyakkkk/vcs-guide">Репозиторий проекта</a></p>
   </footer>
 
   <script src="js/menu.js"></script>

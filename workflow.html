@@ -10,84 +10,99 @@
 <body>
 
   <header>
-    <h1>VCS Guide</h1>
+    <h1><img class="site-logo" src="images/logo-32.webp"
+      srcset="images/logo-32.webp 32w, images/logo-64.webp 64w" sizes="32px"
+      width="32" height="32" alt="" title="Логотип VCS Guide"> VCS Guide</h1>
     <nav>
       <button class="burger" aria-label="Меню">☰</button>
       <ul class="nav-list">
-  <li><a href="index.html">Главная</a></li>
-  <li><a href="history.html">История</a></li>
-  <li><a href="git.html">Git</a></li>
-  <li><a href="svn.html">SVN</a></li>
-  <li><a href="comparison.html">Сравнение</a></li>
-  <li><a href="commands.html">Команды</a></li>
-  <li><a href="workflow.html">Процесс</a></li>
-  <li><a href="video.html">Видео</a></li>
-  <li><a href="contact.html">Контакты</a></li>
-</ul>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="history.html">История</a></li>
+        <li><a href="git.html">Git</a></li>
+        <li><a href="svn.html">SVN</a></li>
+        <li><a href="comparison.html">Сравнение</a></li>
+        <li><a href="commands.html">Команды</a></li>
+        <li><a href="workflow.html">Процесс</a></li>
+        <li><a href="video.html">Видео</a></li>
+        <li><a href="contact.html">Контакты</a></li>
+      </ul>
     </nav>
   </header>
 
   <div class="layout">
     <main>
-  <h2>Рабочий процесс в системах контроля версий</h2>
-  
-  <p>Понимание типичных рабочих процессов помогает эффективно использовать Git и SVN в команде.</p>
+      <h2>Рабочий процесс в системах контроля версий</h2>
 
-  <h3>Базовый цикл работы в Git</h3>
-  <ol>
-    <li><strong>Изменение файлов</strong> — вы редактируете код в рабочей директории</li>
-    <li><strong>Индексация (git add)</strong> — выбираете, какие изменения попадут в коммит</li>
-    <li><strong>Коммит (git commit)</strong> — фиксируете изменения в локальном репозитории</li>
-    <li><strong>Отправка (git push)</strong> — передаёте коммиты на удалённый сервер</li>
-    <li><strong>Получение (git pull)</strong> — забираете изменения от коллег</li>
-  </ol>
+      <p>Понимание типичных рабочих процессов помогает эффективно использовать Git и SVN в команде.</p>
 
-  <h3>Ветвление в Git</h3>
-  <p>Одно из главных преимуществ Git — дешёвое ветвление. Типичные сценарии:</p>
-  <ul>
-    <li><strong>Feature branch</strong> — отдельная ветка под каждую новую функцию</li>
-    <li><strong>Release branch</strong> — ветка для стабилизации релиза</li>
-    <li><strong>Hotfix branch</strong> — ветка для срочных исправлений</li>
-  </ul>
+      <h3 id="git-cycle">Базовый цикл работы в Git</h3>
+      <ol>
+        <li><strong>Изменение файлов</strong> — вы редактируете код в рабочей директории</li>
+        <li><strong>Индексация (git add)</strong> — выбираете, какие изменения попадут в коммит</li>
+        <li><strong>Коммит (git commit)</strong> — фиксируете изменения в локальном репозитории</li>
+        <li><strong>Отправка (git push)</strong> — передаёте коммиты на удалённый сервер</li>
+        <li><strong>Получение (git pull)</strong> — забираете изменения от коллег</li>
+      </ol>
 
-  <h3>Разрешение конфликтов</h3>
-  <p>Конфликты возникают, когда два разработчика изменили одну и ту же строку. Что делать:</p>
-  <ol>
-    <li>Открыть файл с конфликтом — Git вставит маркеры <code>&lt;&lt;&lt;&lt;&lt;&lt;&lt;</code>, <code>=======</code>, <code>&gt;&gt;&gt;&gt;&gt;&gt;&gt;</code></li>
-    <li>Выбрать нужный вариант (или объединить оба)</li>
-    <li>Удалить маркеры конфликта</li>
-    <li>Добавить файл: <code>git add FILE</code></li>
-    <li>Завершить слияние: <code>git commit</code></li>
-  </ol>
+      <h3 id="branches">Ветвление в Git</h3>
+      <p>Одно из главных преимуществ Git — дешёвое ветвление. Типичные сценарии:</p>
+      <ul>
+        <li><strong>Feature branch</strong> — отдельная ветка под каждую новую функцию</li>
+        <li><strong>Release branch</strong> — ветка для стабилизации релиза</li>
+        <li><strong>Hotfix branch</strong> — ветка для срочных исправлений</li>
+      </ul>
 
-  <h3>Рабочий процесс в SVN</h3>
-  <ol>
-    <li><strong>Update</strong> — получить свежие изменения с сервера</li>
-    <li><strong>Edit</strong> — работать с файлами</li>
-    <li><strong>Commit</strong> — отправить изменения на сервер</li>
-    <li>При конфликте — обновить, разрешить, закоммитить</li>
-  </ol>
+      <h3 id="conflicts">Разрешение конфликтов</h3>
+      <p>Конфликты возникают, когда два разработчика изменили одну и ту же строку. Что делать:</p>
+      <ol>
+        <li>Открыть файл с конфликтом. Git пометит оба варианта:
+          <pre><code>&lt;&lt;&lt;&lt;&lt;&lt;&lt; HEAD
+layout: compact
+&#61;======
+layout: wide
+&gt;&gt;&gt;&gt;&gt;&gt;&gt; feature/layout</code></pre>
+        </li>
+        <li>Выбрать нужный вариант (или объединить оба)</li>
+        <li>Удалить маркеры конфликта</li>
+        <li>Добавить файл: <code>git add FILE</code></li>
+        <li>Завершить слияние: <code>git commit</code></li>
+      </ol>
 
-  <h3>Рекомендации</h3>
-  <ul>
-    <li>Делайте небольшие коммиты с осмысленными сообщениями</li>
-    <li>Пишите сообщения в повелительном наклонении: «Add login form»</li>
-    <li>Не коммитьте пароли, ключи и большие бинарные файлы</li>
-    <li>Перед push всегда делайте pull</li>
-  </ul>
-</main>
+      <h3 id="svn-cycle">Рабочий процесс в SVN</h3>
+      <ol>
+        <li><strong>Update</strong> — получить свежие изменения с сервера</li>
+        <li><strong>Edit</strong> — работать с файлами</li>
+        <li><strong>Commit</strong> — отправить изменения на сервер</li>
+        <li>При конфликте — обновить, разрешить, закоммитить</li>
+      </ol>
+
+      <h3 id="tips">Рекомендации</h3>
+      <ul>
+        <li>Делайте небольшие коммиты с осмысленными сообщениями</li>
+        <li>Пишите сообщения в повелительном наклонении: «Add login form»</li>
+        <li>Не коммитьте пароли, ключи и большие бинарные файлы</li>
+        <li>Перед push всегда делайте pull</li>
+      </ul>
+    </main>
 
     <aside>
-      <h3>Быстрые ссылки</h3>
-      <ul>
-        <li><a href="comparison.html">Git vs SVN</a></li>
-        <li><a href="commands.html">Шпаргалка команд</a></li>
-      </ul>
+      <nav aria-labelledby="page-nav">
+        <h3 id="page-nav">На этой странице</h3>
+        <ul>
+          <li><a href="#git-cycle">Базовый цикл работы в Git</a></li>
+          <li><a href="#branches">Ветвление в Git</a></li>
+          <li><a href="#conflicts">Разрешение конфликтов</a></li>
+          <li><a href="#svn-cycle">Рабочий процесс в SVN</a></li>
+          <li><a href="#tips">Рекомендации</a></li>
+          <li><a href="commands.html">Открыть шпаргалку команд</a></li>
+        </ul>
+      </nav>
     </aside>
   </div>
 
   <footer>
-    <p>© 2026, VCS Guide</p>
+    <p>© 2026, VCS Guide · <a href="contact.html">Контакты</a> ·
+      <a href="https://github.com/belyakkkk/vcs-guide">Репозиторий проекта</a></p>
   </footer>
 
   <script src="js/menu.js"></script>

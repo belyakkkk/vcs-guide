@@ -10,68 +10,72 @@
 <body>
 
   <header>
-    <h1>VCS Guide</h1>
+    <h1><img class="site-logo" src="images/logo-32.webp"
+      srcset="images/logo-32.webp 32w, images/logo-64.webp 64w" sizes="32px"
+      width="32" height="32" alt="" title="Логотип VCS Guide"> VCS Guide</h1>
     <nav>
       <button class="burger" aria-label="Меню">☰</button>
       <ul class="nav-list">
-  <li><a href="index.html">Главная</a></li>
-  <li><a href="history.html">История</a></li>
-  <li><a href="git.html">Git</a></li>
-  <li><a href="svn.html">SVN</a></li>
-  <li><a href="comparison.html">Сравнение</a></li>
-  <li><a href="commands.html">Команды</a></li>
-  <li><a href="workflow.html">Процесс</a></li>
-  <li><a href="video.html">Видео</a></li>
-  <li><a href="contact.html">Контакты</a></li>
-</ul>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="history.html">История</a></li>
+        <li><a href="git.html">Git</a></li>
+        <li><a href="svn.html">SVN</a></li>
+        <li><a href="comparison.html">Сравнение</a></li>
+        <li><a href="commands.html">Команды</a></li>
+        <li><a href="workflow.html">Процесс</a></li>
+        <li><a href="video.html">Видео</a></li>
+        <li><a href="contact.html">Контакты</a></li>
+      </ul>
     </nav>
   </header>
 
   <div class="layout">
     <main>
-<h2>Обратная связь</h2>
+      <h2>Обратная связь</h2>
 
-<p>Есть вопросы или предложения по сайту? Напишите нам.</p>
+      <p>Здесь можно составить вопрос по Git или SVN. Для публикации вопроса используйте ссылку на GitHub под формой.</p>
 
-<form>
-  <label for="name">Ваше имя:</label>
-  <input type="text" id="name" name="name" required>
+      <form id="feedback" onsubmit="return false">
+        <label for="name">Ваше имя:</label>
+        <input type="text" id="name" name="name" required>
 
-  <label for="email">Email:</label>
-  <input type="email" id="email" name="email" required>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
 
-  <label for="topic">Тема:</label>
-  <select id="topic" name="topic">
-    <option value="git">Вопрос по Git</option>
-    <option value="svn">Вопрос по SVN</option>
-    <option value="site">Предложение по сайту</option>
-    <option value="other">Другое</option>
-  </select>
+        <label for="topic">Тема:</label>
+        <select id="topic" name="topic">
+          <option value="git">Вопрос по Git</option>
+          <option value="svn">Вопрос по SVN</option>
+          <option value="site">Предложение по сайту</option>
+          <option value="other">Другое</option>
+        </select>
 
-  <label for="message">Сообщение:</label>
-  <textarea id="message" name="message" rows="6" required></textarea>
+        <label for="message">Сообщение:</label>
+        <textarea id="message" name="message" rows="6" required></textarea>
 
-  <button type="submit">Отправить</button>
-</form>
+        <button type="submit">Проверить поля</button>
+      </form>
 
-<h3>Другие способы связи</h3>
-<ul>
-  <li>Email: <a href="mailto:info@vcs-guide.ru">info@vcs-guide.ru</a></li>
-  <li>GitHub: <a href="https://github.com/" target="_blank" rel="noopener">github.com/vcs-guide</a></li>
-</ul>
-</main>
+      <h3 id="github">Другие способы связи</h3>
+      <p>Замечания к материалам можно оставить в
+        <a href="https://github.com/belyakkkk/vcs-guide/issues">обсуждениях проекта на GitHub</a>.
+      </p>
+    </main>
 
     <aside>
-      <h3>Быстрые ссылки</h3>
-      <ul>
-        <li><a href="comparison.html">Git vs SVN</a></li>
-        <li><a href="commands.html">Шпаргалка команд</a></li>
-      </ul>
+      <nav aria-labelledby="page-nav">
+        <h3 id="page-nav">На этой странице</h3>
+        <ul>
+          <li><a href="#feedback">Форма обратной связи</a></li>
+          <li><a href="#github">Другие способы связи</a></li>
+        </ul>
+      </nav>
     </aside>
   </div>
 
   <footer>
-    <p>© 2026, VCS Guide</p>
+    <p>© 2026, VCS Guide · <a href="contact.html">Контакты</a> ·
+      <a href="https://github.com/belyakkkk/vcs-guide">Репозиторий проекта</a></p>
   </footer>
 
   <script src="js/menu.js"></script>

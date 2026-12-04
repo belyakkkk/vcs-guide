@@ -10,68 +10,74 @@
 <body>
 
   <header>
-    <h1>VCS Guide</h1>
+    <h1><img class="site-logo" src="images/logo-32.webp"
+      srcset="images/logo-32.webp 32w, images/logo-64.webp 64w" sizes="32px"
+      width="32" height="32" alt="" title="Логотип VCS Guide"> VCS Guide</h1>
     <nav>
       <button class="burger" aria-label="Меню">☰</button>
       <ul class="nav-list">
-  <li><a href="index.html">Главная</a></li>
-  <li><a href="history.html">История</a></li>
-  <li><a href="git.html">Git</a></li>
-  <li><a href="svn.html">SVN</a></li>
-  <li><a href="comparison.html">Сравнение</a></li>
-  <li><a href="commands.html">Команды</a></li>
-  <li><a href="workflow.html">Процесс</a></li>
-  <li><a href="video.html">Видео</a></li>
-  <li><a href="contact.html">Контакты</a></li>
-</ul>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="history.html">История</a></li>
+        <li><a href="git.html">Git</a></li>
+        <li><a href="svn.html">SVN</a></li>
+        <li><a href="comparison.html">Сравнение</a></li>
+        <li><a href="commands.html">Команды</a></li>
+        <li><a href="workflow.html">Процесс</a></li>
+        <li><a href="video.html">Видео</a></li>
+        <li><a href="contact.html">Контакты</a></li>
+      </ul>
     </nav>
   </header>
 
   <div class="layout">
     <main>
-<h2>Видео о системах контроля версий</h2>
+      <h2>Видео о системах контроля версий</h2>
 
-<p>Обучающие видео помогут быстрее разобраться с Git и SVN. Ниже — рекомендуемые материалы.</p>
+      <p>Обучающие видео помогут быстрее разобраться с Git и SVN. Ниже — рекомендуемые материалы.</p>
 
-<h3>Git: Практический курс для начинающих</h3>
+      <h3 id="player">Git: Практический курс для начинающих</h3>
 
-<iframe 
-  src="https://rutube.ru/play/embed/528ed26fc49f8bda7016b9ee24650d07"
-  title="Git: Практический курс для начинающих"
-  width="560"
-  height="315"
-  loading="lazy"
-  allowfullscreen>
-</iframe>
-      <p>Если плеер не работает — <a href="https://rutube.ru/video/528ed26fc49f8bda7016b9ee24650d07/" target="_blank" rel="noopener">смотрите видео на RuTube</a>.</p>
+      <iframe class="lesson-video"
+        src="https://rutube.ru/play/embed/528ed26fc49f8bda7016b9ee24650d07"
+        title="Git: Практический курс для начинающих"
+        width="560"
+        height="315"
+        loading="lazy"
+        allowfullscreen>
+      </iframe>
 
-<h3>Что посмотреть в этом видео</h3>
-<ul>
-  <li>Основы Git: репозитории, коммиты, ветки</li>
-  <li>Работа с удалёнными репозиториями</li>
-  <li>Разрешение конфликтов на практике</li>
-  <li>Полезные команды для ежедневной работы</li>
-</ul>
+      <h3 id="topics">Что посмотреть в этом видео</h3>
+      <ul>
+        <li>Основы Git: репозитории, коммиты, ветки</li>
+        <li>Работа с удалёнными репозиториями</li>
+        <li>Разрешение конфликтов на практике</li>
+        <li>Полезные команды для ежедневной работы</li>
+      </ul>
 
-<h3>Дополнительные материалы</h3>
-<ul>
-  <li>Git за 30 минут — экспресс-курс</li>
-  <li>Ветвление и слияние — продвинутый уровень</li>
-  <li>SVN для начинающих</li>
-</ul>
-</main>
+      <h3 id="materials">Дополнительные материалы</h3>
+      <ul>
+        <li>Git за 30 минут — экспресс-курс</li>
+        <li>Ветвление и слияние — продвинутый уровень</li>
+        <li>SVN для начинающих</li>
+      </ul>
+    </main>
 
     <aside>
-      <h3>Быстрые ссылки</h3>
-      <ul>
-        <li><a href="comparison.html">Git vs SVN</a></li>
-        <li><a href="commands.html">Шпаргалка команд</a></li>
-      </ul>
+      <nav aria-labelledby="page-nav">
+        <h3 id="page-nav">На этой странице</h3>
+        <ul>
+          <li><a href="#player">Git: Практический курс для начинающих</a></li>
+          <li><a href="#topics">Что посмотреть в этом видео</a></li>
+          <li><a href="#materials">Дополнительные материалы</a></li>
+          <li><a href="workflow.html#conflicts">Разобрать конфликт по шагам</a></li>
+        </ul>
+      </nav>
     </aside>
   </div>
 
   <footer>
-    <p>© 2026, VCS Guide</p>
+    <p>© 2026, VCS Guide · <a href="contact.html">Контакты</a> ·
+      <a href="https://github.com/belyakkkk/vcs-guide">Репозиторий проекта</a></p>
   </footer>
 
   <script src="js/menu.js"></script>
